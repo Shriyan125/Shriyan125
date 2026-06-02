@@ -43,20 +43,6 @@ shriyan@dev:~$ whoami --verbose
 
 </div>
 
----
-
-## 📊 System Metrics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ShriyaNKogta&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ffb4&icon_color=00b4ff&text_color=a0f0d0" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ShriyaNKogta&theme=dark&hide_border=true&background=0d1117&ring=00ffb4&fire=ff003c&currStreakLabel=00ffb4&sideLabels=00b4ff" />
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShriyaNKogta&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ffb4&text_color=a0f0d0" />
-
-</div>
-
----
 
 ## 🌐 Connect
 
