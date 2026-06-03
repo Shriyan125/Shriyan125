@@ -25,7 +25,6 @@ shriyan@dev:~$ whoami --verbose
 ▸ Full Stack Developer crafting end-to-end digital experiences
 ▸ Obsessed with clean code, fast UIs & scalable backends
 ▸ React & Next.js front meets Python & Node.js back
-▸ Currently leveling up: System Design + DevOps
 ▸ Fun fact: I debug with console.log and I'm proud of it ⚡
 ```
 
